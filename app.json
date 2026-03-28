@@ -1,20 +1,31 @@
 {
   "expo": {
-    "name": "budget-tracker",
+    "name": "Budget Tracker",
     "slug": "budget-tracker",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
+    "description": "Simple and clean personal budget tracker. Track income, expenses, and budgets — all stored privately on your device.",
+    "platforms": ["ios", "android"],
+    "privacyPolicyUrl": "https://your-domain.com/privacy",
     "splash": {
       "image": "./assets/splash-icon.png",
       "resizeMode": "contain",
       "backgroundColor": "#ffffff"
     },
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "bundleIdentifier": "com.byteme.budgettracker",
+      "buildNumber": "1"
     },
     "android": {
+      "package": "com.byteme.budgettracker",
+      "versionCode": 1,
+      "permissions": [
+        "android.permission.VIBRATE",
+        "android.permission.INTERNET"
+      ],
       "adaptiveIcon": {
         "backgroundColor": "#E6F4FE",
         "foregroundImage": "./assets/android-icon-foreground.png",
@@ -25,6 +36,18 @@
     },
     "web": {
       "favicon": "./assets/favicon.png"
-    }
+    },
+    "plugins": [
+      "expo-sqlite",
+      "expo-font",
+      "expo-localization",
+      [
+        "@sentry/react-native",
+        {
+          "organization": "your-sentry-org",
+          "project": "budget-tracker"
+        }
+      ]
+    ]
   }
 }
