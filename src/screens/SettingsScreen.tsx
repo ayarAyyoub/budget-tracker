@@ -276,6 +276,24 @@ export const SettingsScreen: React.FC<Props> = ({ navigation }) => {
             </View>
             <Ionicons name="chevron-forward" size={18} color={theme.colors.textSecondary} />
           </PressableScale>
+          <View style={{ borderTopWidth: StyleSheet.hairlineWidth, borderTopColor: theme.colors.border }} />
+          <PressableScale
+            style={styles.settingRow}
+            onPress={() => navigation.navigate('TermsOfService')}
+            accessibilityLabel="View terms of service"
+            accessibilityRole="button"
+          >
+            <View style={[styles.settingIcon, { backgroundColor: '#8B5CF6' + '15' }]}>
+              <Ionicons name="document-text-outline" size={20} color="#8B5CF6" />
+            </View>
+            <View style={styles.settingContent}>
+              <Text style={[styles.settingLabel, { color: theme.colors.text }]}>Terms of Service</Text>
+              <Text style={[styles.settingSubtitle, { color: theme.colors.textSecondary }]}>
+                FR / العربية
+              </Text>
+            </View>
+            <Ionicons name="chevron-forward" size={18} color={theme.colors.textSecondary} />
+          </PressableScale>
         </AnimatedCard>
 
         <View style={{ height: 80 }} />

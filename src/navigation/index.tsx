@@ -12,6 +12,7 @@ import { AddTransactionScreen } from '../screens/AddTransactionScreen';
 import { SettingsScreen } from '../screens/SettingsScreen';
 import { ManageCategoriesScreen } from '../screens/ManageCategoriesScreen';
 import { PrivacyPolicyScreen } from '../screens/PrivacyPolicyScreen';
+import { TermsOfServiceScreen } from '../screens/TermsOfServiceScreen';
 import { Colors } from '../constants/colors';
 
 const Tab = createBottomTabNavigator();
@@ -85,6 +86,7 @@ export const AppNavigator = () => {
         <Stack.Screen name="Settings" component={SettingsScreen} />
         <Stack.Screen name="ManageCategories" component={ManageCategoriesScreen} />
         <Stack.Screen name="PrivacyPolicy" component={PrivacyPolicyScreen} />
+        <Stack.Screen name="TermsOfService" component={TermsOfServiceScreen} />
       </Stack.Navigator>
     </NavigationContainer>
   );
